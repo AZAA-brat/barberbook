@@ -30,6 +30,7 @@ python-dotenv
 Все зависимости перечислены в requirements.txt.
 
 Структура проекта
+```
 barberbook/
 ├── bot.py              # запуск, Dispatcher, подключение роутеров
 ├── config.py           # загрузка .env, часы работы
@@ -55,3 +56,4 @@ barberbook/
     ├── bookings.json
     ├── reviews.json
     └── logs.txt
+```
